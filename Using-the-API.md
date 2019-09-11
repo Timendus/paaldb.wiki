@@ -1,3 +1,7 @@
+Please note that I'm not actually hosting this service yet 😉
+
+It will be up in a bit.
+
 ## Getting all locations
 
 #### Request
