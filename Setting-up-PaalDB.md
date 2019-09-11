@@ -19,10 +19,6 @@ npx sequelize db:migrate
 # Do an initial import
 npm run import
 
-# Start the server
-npm start
+# Start the server in development mode
+npm run dev
 ```
-
-## Development
-
-For development, the easier command to use is `npm run dev` instead of `npm start`.
