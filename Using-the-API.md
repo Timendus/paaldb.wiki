@@ -1,6 +1,4 @@
-Please note that I'm not actually hosting this service yet 😉
-
-It will be up in a bit.
+Is the service down? Experiencing issues? Please [create an issue](https://github.com/Timendus/paaldb/issues/new) and I will get back to you.
 
 ## Getting all locations
 
