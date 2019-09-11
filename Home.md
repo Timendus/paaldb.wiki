@@ -6,5 +6,5 @@ Some of these pages are still todo
 * [[Sources]]
 * Using the API
 * Mirroring PaalDB
-* [[Developing PaalDB]]
+* [[Setting up PaalDB]] for hosting yourself or local development
 
