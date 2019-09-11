@@ -37,7 +37,7 @@ An array of Location objects. This allows you to for example plot all locations 
 #### Request
 
 ```http
-GET http://paaldb.timendus.com/api/locations/0b5ae78f-1937-417d-9906-46453a211123
+GET http://paaldb.timendus.com/api/locations/<location id>
 ```
 
 #### Result
