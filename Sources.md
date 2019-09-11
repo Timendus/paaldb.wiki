@@ -1,4 +1,6 @@
-I found these sources for information on paalkampeer locations:
+PaalDB automatically imports paalkampeer locations from different sources every night.
+
+So far, I have found these different sources:
 
 * [x] [Staatsbosbeheer](https://www.logerenbijdeboswachter.nl/paalkamperen)
 * [x] [Stefan Kruithof's map](https://sites.google.com/site/paalkampeerders/kaart)
@@ -12,7 +14,9 @@ I found these sources for information on paalkampeer locations:
 * [ ] API from udinaturen.dk as used by Danish Shelter app
 * And [various threads](http://forum.bushcraftnederland.nl/viewtopic.php?t=14504) with people [sharing other](https://www.wereldfietser.nl/phpbb/viewtopic.php?t=31030) random maps
 
-_Checked means locations can be automatically imported_
+_Checked means locations will be automatically imported_
+
+## Have something to add? Own the site?
 
 If you know of other sources, or if you're interested in helping to write or
 improve an importer for one of these sources (maybe you own the website..?)
