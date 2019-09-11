@@ -8,7 +8,7 @@ Some of these pages are still todo
 
 * [[Rationale]]
 * [[Sources]]
-* Using the API
+* [[Using the API]]
 * Writing an importer
 * Mirroring PaalDB
 * [[Setting up PaalDB]] for hosting yourself or local development
