@@ -11,5 +11,5 @@ Some of these pages are still todo
 * [[Using the API]]
 * Writing an importer
 * Mirroring PaalDB
-* [[Setting up PaalDB]] for hosting yourself or local development
+* [[Setting up PaalDB]] for local development
 
