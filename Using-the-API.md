@@ -44,7 +44,7 @@ GET http://paaldb.timendus.com/api/locations/<location id>
 
 #### Result
 
-The requested Location object, if it exists, with embedded how it's mentioned and by which [[sources]]. Note that mentions may have (slightly) different coordinates and may be stale.
+The requested Location object, if it exists, with embedded how it's mentioned and by which [[sources]]. Note that mentions may have (slightly) different coordinates and [may be stale](#mentionstatus).
 
 ```json
 {
