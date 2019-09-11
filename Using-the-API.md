@@ -88,6 +88,7 @@ The requested Location object, if it exists, with embedded how it's mentioned an
 
 Either:
 
+* `null` (unknown)
 * `Normaal` (normal, no warning)
 * `Verhoogd` (high, a warning has been issued)
 
