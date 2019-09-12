@@ -105,7 +105,7 @@ Fields can contain HTML for markup, mainly the `description` and `contact` field
 * `h2`
 * `h3`
 * `p`
-* `a` (attributes `href`, `title`. `target` is always "_blank")
+* `a` (attributes `href`, `title`. `target` is always `_blank`)
 * `b`
 * `i`
 * `u`
