@@ -96,3 +96,20 @@ Either:
 
 * `Actief` (active) or
 * `Verwijderd` (stale, or literally: removed)
+
+## `description`
+
+Fields can contain HTML for markup, mainly the `description` and `contact` fields. This HTML has been sanitised and can only contain the following HTML tags (and attributes):
+
+* `h1`
+* `h2`
+* `h3`
+* `p`
+* `a` (attributes `href`, `title`. `target` is always "_blank")
+* `b`
+* `i`
+* `u`
+* `br`
+* `strong`
+* `em`
+* `img` (attributes `src`, `title`, `alt`)
