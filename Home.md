@@ -11,6 +11,7 @@ Some of these pages are still todo
 * [[Rationale]]
 * [[Sources]]
 * [[Using the API]]
+* [[Exporting data from PaalDB]]
 * Writing an importer
 * Mirroring PaalDB
 * [[Setting up PaalDB]] for local development
