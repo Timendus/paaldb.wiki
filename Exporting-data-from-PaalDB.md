@@ -1,3 +1,7 @@
+Is the service down? Experiencing issues? Please [create an issue](https://github.com/Timendus/paaldb/issues/new) and I will get back to you.
+
+## KML
+
 Apart from [[using the API]], you can also download all the locations in PaalDB through a KML export:
 
 ```http
