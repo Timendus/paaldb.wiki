@@ -16,6 +16,15 @@ So far, I have found these different sources:
 
 _Checked means locations will be automatically imported_
 
+## Criteria for sources
+
+The locations the source provides should:
+
+* allow me to spend the night there legally;
+* allow me to pitch a small tent there;
+* without bothering anyone;
+* without paying any fees.
+
 ## Have something to add? Own the site?
 
 If you know of other sources, or if you're interested in helping to write or
