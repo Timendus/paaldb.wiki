@@ -10,8 +10,8 @@ So far, I have found these different sources:
 * [ ] [Hiking-site.nl](https://www.hiking-site.nl/routes_paalkamperen.php)
 * [ ] [Natuur en Bos](https://www.natuurenbos.be/kamperen) (Belgium)
 * [x] [Bivakzone.be](http://www.bivakzone.be/) (Belgium)
-* [ ] [Shelters in Sweden](https://www.google.com/maps/d/u/0/viewer?mid=1doLXXvokOtiMzthVz0SLFjEPmD4&ll=63.4103055477356%2C15.615789630029894&z=5)
-* [ ] API from udinaturen.dk as used by Danish Shelter app
+* [x] [Shelters in Sweden](https://www.google.com/maps/d/u/0/viewer?mid=1doLXXvokOtiMzthVz0SLFjEPmD4&ll=63.4103055477356%2C15.615789630029894&z=5)
+* [x] API from udinaturen.dk as used by Danish Shelter app
 * And [various threads](http://forum.bushcraftnederland.nl/viewtopic.php?t=14504) with people [sharing other](https://www.wereldfietser.nl/phpbb/viewtopic.php?t=31030) random maps
 
 _Checked means locations will be automatically imported_
