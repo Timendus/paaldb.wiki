@@ -20,10 +20,11 @@ _Checked means locations will be automatically imported_
 
 The locations the source provides should:
 
-* allow me to spend the night there legally;
+* allow me to spend a night in nature there legally;
 * allow me to pitch a small tent there;
 * without bothering anyone;
-* without paying any fees.
+* without paying any fees;
+* without having to "be a member" or anything.
 
 ## Have something to add? Own the site?
 
