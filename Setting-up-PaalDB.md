@@ -17,7 +17,7 @@ npx sequelize db:create
 npx sequelize db:migrate
 
 # Do an initial import
-npm run import
+node scripts/import.js
 
 # Start the server in development mode
 npm run dev
