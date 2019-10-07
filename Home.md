@@ -11,5 +11,6 @@ PaalDB can currently import locations from several [[sources]]. It then tries to
 * [[Using the API]]
 * [[Exporting data from PaalDB]]
 * [[Setting up PaalDB]] for local development
+* [[Writing an importer]]
 * [[Future ideas]]
 
