@@ -1,0 +1,121 @@
+The importers live in [`tasks/importers`](https://github.com/Timendus/paaldb/tree/master/tasks/importers). Each source has its own file in this directory that defines where to find the information and how to transform the data into a format that the PaalDB database can store.
+
+An importer basically has one job: export an object with a `run` method that returns a `Promise` that always resolves.
+
+```javascript
+module.exports.run = () => Promise.resolve();
+```
+
+But because all importers need to do pretty much the same inside this promise, we have standardised this. We have helpers that define a DSL that you can use to declaratively define the source.
+
+## Helpers
+
+Depending on your source format, select the right helper:
+
+* `import-helpers/xml` parses input using the compact form of [xml-js](https://www.npmjs.com/package/xml-js)
+* `import-helpers/html` parses input using [html-node-parser](https://www.npmjs.com/package/node-html-parser)
+* `import-helpers/json` parses input using `JSON.parse`.
+
+## Using the DSL
+
+With these helpers, the most basic KML importer looks like this:
+
+```javascript
+const xmlImporter = require('../../util/import-helpers/xml');
+
+module.exports = xmlImporter({
+  task: __filename, // Required
+
+  // The URL to GET, this should be a string
+  url:  "https://www.somesource.com/link-to-kml-file",
+
+  // Collect source information
+  // This function should return an object with these three properties:
+  source: xml => ({
+    name:        "My Source Name",
+    description: xml.kml.Document.description._text, // Or you can hardcode this
+    contact:     "<a href='https://www.somesource.com/contact/'>Contact form for My Source</a>"
+  }),
+
+  // Collect the locations we mention
+  // This function should return an array of objects, one for each location
+  mentions: xml => xml.kml.Document.Folder.Placemark.map((p) => {
+    const [lon, lat] = p.Point.coordinates._text.split(',');
+
+    // Minimum set of properties for a location:
+    return {
+      name:        p.name._text,
+      latitude:    lat,
+      longitude:   lon
+    }
+  })
+});
+```
+
+You can do the same thing to fetch a website and collect information from that using `import-helpers/html` ([Staatsbosbeheer](https://github.com/Timendus/paaldb/blob/master/tasks/importers/staatsbosbeheer.js) is a good example here) or to fetch data from a JSON endpoint using `import-helpers/json`.
+
+### Advanced features
+
+#### Pagination
+
+```javascript
+const jsonImporter = require('../../util/import-helpers/json');
+const array        = require('../../util/array');
+
+module.exports = jsonImporter({
+
+  // ...
+
+  // This source uses pagination. Fetch all pages untill we have all locations
+  nextUrl: json => json.meta.next ? `${root}${json.meta.next}` : false,
+
+  // Reduce the responses to one array with locations
+  combineResponses: responses => array.flatten(responses.map(r => r.objects)),
+
+  // The `source` and `mentions` functions are now called with the combined response
+
+  // ...
+
+});
+```
+
+#### Mentions spread over multiple URLs
+
+```javascript
+const htmlImporter = require('../../util/import-helpers/html');
+
+module.exports = htmlImporter({
+
+  // ...
+
+  // Information on the different locations is spread over a lot of pages
+  // Find or generate the URLs for the different pages:
+  mentionUrls: html => html.querySelectorAll('nav li a')
+                           .map(a => a.attributes.href),
+
+  // The `mentions` function is now called for each of these URLs and should
+  // return an array of objects each time, that will be combined in the end.
+
+  // ...
+
+});
+```
+
+#### Sources using a different map projection
+
+```javascript
+module.exports = xmlImporter({
+
+  // ...
+
+  // This source provides coordinates in this projection
+  projection: 'EPSG:25832',
+
+  // The `mentions` function may now return `latitude` and `longitude` properties
+  // in EPSG:25832 projection, which will automatically get converted.
+
+  // ...
+
+});
+```
+
