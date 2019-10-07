@@ -1,4 +1,4 @@
-The importers live in [`tasks/importers`](https://github.com/Timendus/paaldb/tree/master/tasks/importers). Each source has its own file in this directory that defines where to find the information and how to transform the data into a format that the PaalDB database can store.
+The importers live in [`tasks/importers`](https://github.com/Timendus/paaldb/tree/master/tasks/importers). Each [[source|Sources]] has its own file in this directory that defines where to find the information and how to transform the data into a format that the PaalDB database can store.
 
 An importer basically has one job: export an object with a `run` method that returns a `Promise` that always resolves.
 
