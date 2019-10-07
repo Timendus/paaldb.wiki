@@ -28,6 +28,4 @@ The locations the source provides should:
 
 ## Have something to add? Own the site?
 
-If you know of other sources, or if you're interested in helping to write or
-improve an importer for one of these sources (maybe you own the website..?)
-please get in touch with me through [mail@timendus.com](mailto:mail@timendus.com).
+If you know of other sources, or if you're interested in helping to [[write or improve|Writing an importer]] an importer for one of these sources (maybe you own the website..?) please get in touch with me through [mail@timendus.com](mailto:mail@timendus.com).
