@@ -121,3 +121,25 @@ module.exports = xmlImporter({
 });
 ```
 
+### All properties
+
+```javascript
+{
+  task:       'string', // The name of this task, should be __filename
+  url:        'string', // What to GET first
+  projection: 'string', // The projection the source uses, if not WGS84 [optional]
+
+  // For pagination
+  nextUrl: (data) => 'string' || false,    // Receives the result from the last GET, provides the next url or `false` to stop [optional]
+  combineResponses: (array) => 'whatever', // Receives all the results and may combine those [optional]
+
+  // To define the source
+  source: (data) => ({}) // Receives the result(s) and returns a source object
+
+  // For mentions spread across pages
+  mentionUrls: (data) => ['string', 'string'] // Receives the result(s) and may return an array of additional urls to GET [optional]
+
+  // To define the mentions
+  mentions: (result, {source, url}) => [{}, {}] // Receives the result(s), the source object and the first url or the mentionUrl and should return an array of mention objects. May be called multiple times.
+}
+```
