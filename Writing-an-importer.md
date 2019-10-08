@@ -103,6 +103,8 @@ module.exports = htmlImporter({
 
 #### Sources using a different map projection
 
+PaalDB uses WGS84 projection internally for all coordinates. If your source uses something else you can specify that and it will be converted using [proj4](https://www.npmjs.com/package/proj4).
+
 ```javascript
 module.exports = xmlImporter({
 
