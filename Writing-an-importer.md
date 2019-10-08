@@ -134,10 +134,10 @@ module.exports = xmlImporter({
   combineResponses: (array) => 'whatever', // Receives all the results and may combine those [optional]
 
   // To define the source
-  source: (data) => ({}) // Receives the result(s) and returns a source object
+  source: (data) => ({}), // Receives the result(s) and returns a source object
 
   // For mentions spread across pages
-  mentionUrls: (data) => ['string', 'string'] // Receives the result(s) and may return an array of additional urls to GET [optional]
+  mentionUrls: (data) => ['string', 'string'], // Receives the result(s) and may return an array of additional urls to GET [optional]
 
   // To define the mentions
   mentions: (result, {source, url}) => [{}, {}] // Receives the result(s), the source object and the first url or the mentionUrl and should return an array of mention objects. May be called multiple times.
