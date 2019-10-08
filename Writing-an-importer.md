@@ -143,3 +143,38 @@ module.exports = xmlImporter({
   mentions: (result, {source, url}) => [{}, {}] // Receives the result(s), the source object and the first url or the mentionUrl and should return an array of mention objects. May be called multiple times.
 }
 ```
+
+### Source fields
+
+```javascript
+{
+  name:        "A name that should never change",
+  description: "A description of your source, which may change over time",
+  contact:     "<a href='https://www.somesource.com/contact/'>A link to a contact form</a> or e-mail address or phone number where we can reach whoever manages the content of the source"
+}
+```
+
+### Mention fields
+
+```javascript
+{
+  // Required
+  name:        "The name of the place",
+  latitude:    50.1234567,  // Latitude and longitude
+  longitude:   6.1234567,   // as either number or string
+
+  // Optional
+  externalId:  12345, // Identifier that you can map to for the next import, string or integer
+  date:        Date.parse('date'), // When did the source last confirm this location?
+  link:        "http://site.com/page/id", // Deep link to the location on the source's website
+  description: "A longer <b>description</b>, may contain (some) HTML",
+  
+  properties: {
+    hasShelter:   true || false,  // Properties of the location, which
+    hasFireplace: true || false,  // are all optional. See other importers
+    hasToilet:    true || false,  // for all existing properties, and use
+    fireAllowed:  true || false,  // those first.
+    // and many more options
+  }
+}
+```
